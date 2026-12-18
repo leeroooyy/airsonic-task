@@ -1,0 +1,14 @@
+<powershell>
+net user Administrator '${password}'
+
+winrm quickconfig -q
+$cert = New-SelfSignedCertificate -CertStoreLocation Cert:\LocalMachine\My -DnsName "packer"
+Get-ChildItem WSMan:\localhost\Listener | Where-Object { $_.Keys -contains "Transport=HTTPS" } | Remove-Item -Recurse -Force
+New-Item -Path WSMan:\localhost\Listener -Transport HTTPS -Address * -CertificateThumbPrint $cert.Thumbprint -Force
+Set-Item -Path WSMan:\localhost\Service\Auth\Basic -Value $true
+Set-Item -Path WSMan:\localhost\MaxTimeoutms -Value 7200000
+
+New-NetFirewallRule -DisplayName "WinRM HTTPS (Packer)" -Direction Inbound -Protocol TCP -LocalPort 5986 -Action Allow
+Set-Service -Name WinRM -StartupType Automatic
+Restart-Service WinRM
+</powershell>
