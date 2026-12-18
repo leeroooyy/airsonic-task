@@ -1,0 +1,8 @@
+2026-12-18 18:36	build #2	alma	ami-01d13011d7b9a91dc	airsonic=10.6.2 java=jdk8u514-b01
+2026-12-18 18:36	build #2	debian	ami-09b33858d3a70edb5	airsonic=10.6.2 java=jdk8u514-b01
+2026-12-18 18:36	build #2	fedora	ami-0e54af23107bdec0b	airsonic=10.6.2 java=jdk8u514-b01
+2026-12-18 18:36	build #2	rhel	ami-09577f868701b09f9	airsonic=10.6.2 java=jdk8u514-b01
+2026-12-18 18:36	build #2	rocky	ami-0f25fde3b08be9a5e	airsonic=10.6.2 java=jdk8u514-b01
+2026-12-18 18:36	build #2	suse	ami-016a052692a29737f	airsonic=10.6.2 java=jdk8u514-b01
+2026-12-18 18:36	build #2	ubuntu	ami-0f3130f05acfec11a	airsonic=10.6.2 java=jdk8u514-b01
+2026-12-18 18:36	build #2	windows	ami-064130e8a249fde8f	airsonic=10.6.2 java=jdk8u514-b01
